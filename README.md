@@ -1,9 +1,10 @@
-![Azad · Full-stack developer building web apps and automating workflows](./hero.gif)
+![Azad · Full-stack developer](./hero.gif)
 
-## What I build
+![Azad @azadnexo · I build web apps for people who work out of spreadsheets and inboxes.](./profile.png)
 
-![Data interfaces for large lists, email follow-ups and Excel integrations](./work.png)
+![Public GitHub stats and contribution snake](./stats.gif)
 
-## My toolkit
+![Data interfaces, email automation and Excel integrations](./work.png)
 
 ![TypeScript, React, Next.js, Tailwind CSS, Node.js, Supabase and PostgreSQL](./stack.png)
+
